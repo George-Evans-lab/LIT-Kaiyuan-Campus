@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#272e2c" />
+  <meta name="description" content="从东门到九九广场，漫游洛阳理工学院开元校区。在地图上找路，骑行、驾车，或从空中俯瞰校园四季。" />
+  <link rel="icon" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="preload" as="image" href="./kaiyuan.webp" />
+  <link rel="preload" as="font" href="./ink.ttf" type="font/ttf" crossorigin />
+  <title>回到开元 · 洛阳理工学院 3D 校园漫游</title>
+  <script type="module" crossorigin src="./assets/index-CyulTd8A.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-COmn5uCc.css">
+</head>
+<body>
+  <main id="app">
+    <section id="home" aria-label="漫游首页">
+      <div class="panorama"><div class="campus-photo"></div></div>
+      <canvas id="air" aria-hidden="true"></canvas>
+      <header class="top">
+        <img class="brand" src="./brand.png" alt="洛阳理工学院" />
+        <div class="tools" id="home-tools"></div>
+      </header>
+      <div class="intro">
+        <div class="logotype"><h1>回到开元</h1><span class="seal" aria-hidden="true">洛<br>理</span></div>
+        <div class="latin">BACK TO KAIYUAN</div>
+        <div class="subtitle">洛阳理工学院<span>·</span>开元校区</div>
+        <div class="start-row">
+          <button class="primary" data-do="start"><span class="start-play" data-icon="Play"></span><span id="start-label">开始漫游</span><span class="go-arrow" data-icon="ArrowRight"></span></button>
+          <button class="restart" data-do="restart" aria-label="从东门重新开始" title="从东门重新开始" hidden data-icon="RotateCcw"></button>
+        </div>
+        <nav class="shortcuts" aria-label="校园体验">
+          <button data-do="map"><span data-icon="Map"></span>校园地图</button>
+          <button data-do="flight"><span data-icon="Drone"></span>航拍模式</button>
+          <button data-do="role"><span data-icon="UserRound"></span>角色选择</button>
+        </nav>
+      </div>
+      <footer class="foot">
+        <button data-do="env" class="climate" title="环境设置" aria-label="环境设置"></button>
+        <div class="foot-right"><button data-do="offline" id="offline-btn"><span data-icon="CloudDownload"></span><span id="install-label">下载离线校园</span></button><button data-do="about" class="version" title="关于回到开元">V1.0</button></div>
+      </footer>
+    </section>
+    <section id="viewport" aria-label="3D 校园漫游" hidden>
+      <canvas id="game" tabindex="0" aria-label="3D 校园"></canvas>
+      <div id="hud"></div>
+      <button id="restore" class="circle" aria-label="显示界面" hidden data-do="hide" data-icon="Eye"></button>
+    </section>
+    <div id="loader" hidden><span class="spin"></span>正在进入开元校区</div>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </main>
+</body>
+</html>
+
