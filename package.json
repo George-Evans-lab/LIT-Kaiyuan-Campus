@@ -1,0 +1,20 @@
+{
+  "name": "back-to-kaiyuan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "standalone": "node scripts/standalone.mjs"
+  },
+  "dependencies": {
+    "three": "0.179.1",
+    "lucide": "0.539.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.55.0",
+    "vite": "^7.3.2"
+  }
+}
