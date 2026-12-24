@@ -7,6 +7,10 @@
 [![Vite](https://img.shields.io/badge/Vite-7.x-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![License](https://img.shields.io/badge/license-MIT-386e58?style=flat-square)](LICENSE)
 [![Static](https://img.shields.io/badge/deploy-pure%20static-2f7d6b?style=flat-square)](#-快速开始)
+[![Online](https://img.shields.io/badge/demo-online%20%F0%9F%9A%80-2ea44f?style=flat-square)](https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/)
+
+> 🕹️ **在线体验 3D 校园**：<https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/>
+> 🎬 **在线观看巡航视频**：<https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/media/cruise.mp4>
 
 ---
 
@@ -15,23 +19,25 @@
 95 秒航拍巡航实拍（1280×672 · H.264 · 30 fps · 带声音），俯瞰图书馆、湖区、教学楼群、田径场与球场：
 
 <p align="center">
-  <video src="https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise.mp4" poster="https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise-poster.jpg" controls width="100%" preload="metadata">
-    <a href="https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise.mp4">点击在线观看巡航视频（MP4）</a>
-  </video>
+  <a href="https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/media/cruise.mp4" title="点击在线播放巡航演示视频">
+    <img src="docs/media/cruise-poster.jpg" alt="巡航演示视频封面 · 点击在线播放" width="100%">
+  </a>
 </p>
 
-- ▶️ 在线观看 / 下载：[docs/media/cruise.mp4](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise.mp4)（约 18 MB）
+- ▶️ **在线观看（点击封面即可直接播放）**：<https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/media/cruise.mp4>
+- ⬇️ 下载原片（约 18 MB，MP4 / H.264 + AAC）：[docs/media/cruise.mp4](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise.mp4)
 - 🖼️ 视频封面：[docs/media/cruise-poster.jpg](docs/media/cruise-poster.jpg)
 - 📄 仓库内文件页：[docs/media/cruise.mp4](docs/media/cruise.mp4)
 
-> 视频为 Web 友好的 H.264 / AAC MP4，已做 `faststart` 处理，支持边下边播；若页面内嵌播放器未显示，可点击上方链接在浏览器新标签页中直接播放。
+> 视频托管在项目的在线演示站（GitHub Pages，`gh-pages` 分支）上，服务端返回 `video/mp4` 并支持 Range 分段加载，在浏览器中打开链接即可在线播放、拖动进度与全屏，无需下载。MP4 已做 `faststart` 处理，桌面与移动端浏览器均可直接观看。
 
 ---
 
 ## 📦 直接下载
 
-| 资源 | 内容 | 大小 | 下载链接 |
+| 资源 | 内容 | 大小 | 链接 |
 | --- | --- | --- | --- |
+| **在线体验（免下载）** | GitHub Pages 托管的完整 3D 校园 | — | **[🕹️ 打开在线版](https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/)** |
 | **整个仓库（ZIP）** | 全部源码、素材、文档、构建产物与演示视频 | 约 27 MB | **[⬇️ LIT-Kaiyuan-Campus-main.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/archive/refs/heads/main.zip)** |
 | 单文件离线版 | `Kaiyuan-V1.0.html`：所有脚本、样式、贴图、字体与声音都内嵌在一个 HTML 中，**双击即可离线漫游** | 约 2.6 MB | [下载 Kaiyuan-V1.0.html](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0.html) |
 | 网页部署包 | `Kaiyuan-V1.0-web.zip`：`dist/` 目录的压缩包，解压后放到任意静态服务器即可上线 | 约 1.8 MB | [下载 Kaiyuan-V1.0-web.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0-web.zip) |
@@ -127,10 +133,12 @@
 1. 下载 [Kaiyuan-V1.0.html](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0.html)；
 2. 双击用 Chrome / Edge / Firefox 等现代浏览器打开，即可离线漫游。
 
-### 方式二：部署网页版
-1. 下载 [Kaiyuan-V1.0-web.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0-web.zip) 并解压（内容即 `dist/` 目录）；
-2. 将解压出的文件放到任意静态托管（Nginx、对象存储、GitHub Pages、Vercel、Netlify 等）；
-3. 通过 **HTTPS** 访问站点即可完整体验（含「离线校园」下载）。本地预览可用 `npx serve dist` 或 `python -m http.server`。
+### 方式二：在线访问或自行部署网页版
+- **在线版**：<https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/>。由仓库的 `gh-pages` 分支（`dist/` 构建产物 + `media/` 演示视频）通过 GitHub Pages 发布，巡航视频也托管在同一站点：<https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/media/cruise.mp4>。
+- **自行部署**：
+  1. 下载 [Kaiyuan-V1.0-web.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0-web.zip) 并解压（内容即 `dist/` 目录），或直接使用仓库内的 `dist/`；
+  2. 将文件放到任意静态托管（Nginx、对象存储、GitHub Pages、Vercel、Netlify 等）；
+  3. 通过 **HTTPS** 访问站点即可完整体验（含「离线校园」下载）。本地预览可用 `npx serve dist` 或 `python -m http.server`。
 
 > 注意：`dist/index.html` 使用 ES Module，直接以 `file://` 双击会被浏览器模块跨域策略拦截；需要单文件离线体验请使用方式一的 `Kaiyuan-V1.0.html`。
 
@@ -202,6 +210,7 @@ node scripts/check-campus.mjs   # 可选：运行场景几何、命名、镜头�
 ├─ docs/
 │  ├─ campus-references.md     # 场景还原的参考资料与现场记录
 │  └─ media/                   # cruise.mp4（巡航演示视频）与 cruise-poster.jpg（封面）
+├─ gh-pages（远端分支）         # 在线演示站：dist/ 构建产物 + media/ 视频，由 GitHub Pages 托管
 ├─ Kaiyuan-V1.0.html           # 单文件离线版（约 2.6 MB）
 ├─ Kaiyuan-V1.0-web.zip        # 网页部署包（dist/ 的压缩包）
 ├─ package.json / pnpm-lock.yaml / pnpm-workspace.yaml
