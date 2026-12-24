@@ -38,7 +38,7 @@
 | 资源 | 内容 | 大小 | 链接 |
 | --- | --- | --- | --- |
 | **在线体验（免下载）** | GitHub Pages 托管的完整 3D 校园 | — | **[🕹️ 打开在线版](https://george-evans-lab.github.io/LIT-Kaiyuan-Campus/)** |
-| **整个仓库（ZIP）** | 全部源码、素材、文档、构建产物与演示视频 | 约 27 MB | **[⬇️ LIT-Kaiyuan-Campus-main.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/archive/refs/heads/main.zip)** |
+| **整个仓库（ZIP）** | 全部源码、素材、文档、构建产物与演示视频 | 约 24 MB | **[⬇️ LIT-Kaiyuan-Campus-main.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/archive/refs/heads/main.zip)** |
 | 单文件离线版 | `Kaiyuan-V1.0.html`：所有脚本、样式、贴图、字体与声音都内嵌在一个 HTML 中，**双击即可离线漫游** | 约 2.6 MB | [下载 Kaiyuan-V1.0.html](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0.html) |
 | 网页部署包 | `Kaiyuan-V1.0-web.zip`：`dist/` 目录的压缩包，解压后放到任意静态服务器即可上线 | 约 1.8 MB | [下载 Kaiyuan-V1.0-web.zip](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/Kaiyuan-V1.0-web.zip) |
 | 巡航演示视频 | `docs/media/cruise.mp4` | 约 18 MB | [下载 cruise.mp4](https://github.com/George-Evans-lab/LIT-Kaiyuan-Campus/raw/main/docs/media/cruise.mp4) |
